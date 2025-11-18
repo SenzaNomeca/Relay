@@ -1,0 +1,4 @@
+fastapi
+uvicorn
+web3==7.2.0
+requests
