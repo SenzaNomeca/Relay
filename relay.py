@@ -104,10 +104,9 @@ async def recibir(req: Request):
     try:
         tx = contract.functions.storeReading(
             body["device_id"],
-            int(body["temperature"] * 10),
-            int(body["humidity"] * 10),
-            int(body["timestamp_ms"]),
-            cid if cid else ""
+            int(body["temperature"]),   # sin multiplicar por 10
+            int(body["humidity"]),      # sin multiplicar por 10
+            int(body["timestamp_ms"])
         ).build_transaction({
             "from": account.address,
             "nonce": w3.eth.get_transaction_count(account.address),
