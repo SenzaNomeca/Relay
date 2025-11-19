@@ -39,10 +39,9 @@ ABI = [
     {
         "inputs": [
             {"internalType": "string", "name": "deviceId", "type": "string"},
-            {"internalType": "int16", "name": "temperatureTimes10", "type": "int16"},
-            {"internalType": "uint16", "name": "humidityTimes10", "type": "uint16"},
-            {"internalType": "uint256", "name": "timestampMs", "type": "uint256"},
-            {"internalType": "string", "name": "cid", "type": "string"}
+            {"internalType": "uint256", "name": "temperature", "type": "uint256"},
+            {"internalType": "uint256", "name": "humidity", "type": "uint256"},
+            {"internalType": "uint256", "name": "timestamp", "type": "uint256"}
         ],
         "name": "storeReading",
         "outputs": [],
